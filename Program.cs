@@ -23,6 +23,7 @@ if (!string.IsNullOrEmpty(port))
     builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
 }
 
+
 // --- LECTURA EXPLÍCITA DE VARIABLES DE ENTORNO PARA JWT ---
 // Ahora leemos directamente del ambiente, cargado por DotNetEnv
 var jwtKey = Environment.GetEnvironmentVariable("JWT_KEY");
